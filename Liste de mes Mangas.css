@@ -768,9 +768,11 @@ h2 {
     }
 
     #filter {
-        margin-left: 0;
+        margin-left: auto;
         gap: 10px;
         width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     #FilterLetter,
