@@ -799,7 +799,7 @@ h2 {
         display: flex;
         align-items: center;
         justify-content: center;
-        font-family: 'Courier New', Courier, monospace;
+        /*font-family: 'Courier New', Courier, monospace;*/
         transition: 0.3s ease;
         text-align: center;
         margin-bottom: 5%;
