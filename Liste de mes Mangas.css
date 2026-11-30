@@ -20,6 +20,12 @@ body {
     font-weight: 400;
 }
 
+@font-face {
+    font-family: 'Beau_rivage';
+    src: url('./BeauRivage-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
 #en-tete {
     display: flex;
     justify-content: flex-end;
@@ -307,13 +313,12 @@ h2 {
     align-items: center;
     margin-bottom: 0.5%;
     width: max-content;
-    font-size: 18px;
-    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-family: 'Beau_rivage', serif;
     flex-direction: row;
     text-decoration-line: none;
-    font-weight: bold;
-    text-transform: uppercase;
-    transition: 0.3s ease;
+    font-weight: 600;
+    transition: 0.5s ease;
     letter-spacing: 1px;
 }
 
@@ -812,12 +817,12 @@ h2 {
         display: flex;
         align-items: center;
         justify-content: center;
-        font-family: 'Times New Roman', Times, serif;
-        transition: 0.3s ease;
+        font-family: 'Beau_rivage', serif;
         text-align: center;
         margin-bottom: 5%;
-        margin-left: 20%;
-        font-weight: bold;
+        font-weight: 600;
+        width: 90%;
+        font-size: 20px;
     }
 
     .developpe_manga {
