@@ -8,6 +8,18 @@ body {
     margin-bottom: 2%;
 }
 
+@font-face {
+    font-family: 'Old English MT';
+    src: url('./UnifrakturMaguntia-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Algerian';
+    src: url('./Rye-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
 #en-tete {
     display: flex;
     justify-content: flex-end;
@@ -109,8 +121,7 @@ h1 {
     text-decoration-color: red;
     text-align: center;
     font-size: 60px;
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    font-style: italic;
+    font-family: 'Old English MT', serif;
     color: azure;
 }
 
@@ -279,6 +290,8 @@ h2 {
     color: azure;
     display: flex;
     align-items: center;
+    font-family: 'Algerian', serif;
+    font-weight: 50;
 }
 
 .extrait_bloc {
@@ -799,13 +812,11 @@ h2 {
         display: flex;
         align-items: center;
         justify-content: center;
-        font-family: 'Times New Roman', Times, serif;
+        font-family: 'Courier New', Courier, monospace;
         transition: 0.3s ease;
         text-align: center;
         margin-bottom: 5%;
         margin-left: 20%;
-		font-weight: bold;
-		letter-spacing: 1px;
     }
 
     .developpe_manga {
