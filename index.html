@@ -9,7 +9,8 @@
     <title>Liste de mes Mangas</title>
 </head>
 
-<body onload="compteurMangas()">
+<body id="top" onload="compteurMangas()">
+    <a id="retour_top" href="#top"><img src="back-to-top.svg" alt="Retour en haut" title="Retour en haut"></a>
     <div id="en-tete">
         <div class="documentation-container">
             <button onclick="menu_pc()" id="documentation" title="Documentation">
@@ -28,10 +29,11 @@
                 <a href="https://www.myutaku.com/" target="_blank">Myutaku - Accueil</a>
                 <a href="https://www.manga-sanctuary.com/" target="_blank">Manga Sanctuary - Accueil</a>
             </div>
-            <img id="reload" onclick="reload('rechargement')" src="Livre.svg" alt="" title="Actualiser la page">
+            <img id="reload" onclick="reload('rechargement')" src="Livre.svg" alt="Actualiser la page"
+                title="Actualiser la page">
         </div>
     </div>
-    <img class="menu-btn" onclick="menu('deploye')" src="Menu.svg" alt="" width="50" height="50">
+    <img class="menu-btn" onclick="menu('deploye')" src="Menu.svg" alt="Menu" width="50" height="50">
     <div id="menu" class="menu">
         <a href="Annexe.pdf?date=26-11-2026" target="_blank">Annexe</a>
         <a href="OUR LOVE LANGUAGE -  Analyse.pdf?date=26-11-2026" target="_blank">OUR LOVE LANGUAGE -

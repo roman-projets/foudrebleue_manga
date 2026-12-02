@@ -4,6 +4,21 @@ function reload(re) {
     }
 }
 
+const backToTop = document.getElementById("retour_top");
+
+window.addEventListener("scroll", () => {
+    backToTop.classList.toggle("visible", window.scrollY > 710);
+});
+
+backToTop.addEventListener("click", (event) => {
+    event.preventDefault();
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
 let menuMobileOuvert = false;
 let menuDesktopOuvert = false;
 

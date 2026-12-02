@@ -26,6 +26,27 @@ body {
     font-weight: 400;
 }
 
+#retour_top {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+#retour_top.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+#retour_top img {
+    width: 150%;
+}
+
 #en-tete {
     display: flex;
     justify-content: flex-end;
@@ -748,6 +769,15 @@ h2 {
         width: 60px;
         right: 40%;
         bottom: 5%;
+        z-index: 1000;
+    }
+
+    #retour_top {
+        display: block;
+        position: fixed;
+        width: 40px;
+        right: 20px;
+        bottom: 4.5%;
         z-index: 1000;
     }
 
