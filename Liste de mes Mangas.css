@@ -691,8 +691,9 @@ h2 {
 
     .liste-tomes,
     .masquer.ouvert {
-        justify-content: center;
+        justify-content: left;
         gap: 16px;
+        margin-left: 2%;
     }
 
     .align {
@@ -732,10 +733,11 @@ h2 {
     }
 
     .filigrane {
-        font-size: 1.35rem;
+        font-size: 18px;
         letter-spacing: 2px;
         max-width: 90%;
         white-space: nowrap;
+        transform: translate(-68%, 0%) rotate(-50deg);
     }
 
     .separator {
