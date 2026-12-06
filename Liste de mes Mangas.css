@@ -28,8 +28,8 @@ body {
 
 #retour_top {
     position: fixed;
-    bottom: 12%;
-    right: 2%;
+    bottom: 14.5%;
+    right: 3%;
     z-index: 1000;
     opacity: 0;
     visibility: hidden;
@@ -53,8 +53,8 @@ body {
 
 #retour_bottom {
     position: fixed;
-    bottom: 2%;
-    right: 2%;
+    bottom: 3%;
+    right: 3%;
     z-index: 1000;
     opacity: 0;
     visibility: hidden;
