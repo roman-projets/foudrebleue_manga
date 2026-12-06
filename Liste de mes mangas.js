@@ -19,6 +19,39 @@ backToTop.addEventListener("click", (event) => {
     });
 });
 
+const backToBottom = document.getElementById("retour_bottom");
+
+window.addEventListener("scroll", () => {
+    backToBottom.classList.toggle("visible", window.scrollY > 710);
+});
+
+window.addEventListener("scroll", () => {
+    const enBas = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 20;
+    backToBottom.classList.toggle("visible", window.scrollY > 710 && !enBas);
+});
+
+backToBottom.addEventListener("click", (event) => {
+    event.preventDefault();
+
+    window.scrollTo({
+        top: document.documentElement.scrollHeight,
+        behavior: "smooth"
+    });
+});
+
+backToBottom?.addEventListener("click", (event) => {
+    event.preventDefault();
+
+    window.scrollTo({
+        top: document.documentElement.scrollHeight,
+        behavior: "smooth"
+    });
+});
+
+window.addEventListener("scroll", updateBackToBottom, { passive: true });
+window.addEventListener("resize", updateBackToBottom, { passive: true });
+updateBackToBottom();
+
 let menuMobileOuvert = false;
 let menuDesktopOuvert = false;
 

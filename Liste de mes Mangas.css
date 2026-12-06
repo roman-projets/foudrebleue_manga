@@ -28,7 +28,7 @@ body {
 
 #retour_top {
     position: fixed;
-    bottom: 50px;
+    bottom: 140px;
     right: 50px;
     z-index: 1000;
     opacity: 0;
@@ -48,6 +48,37 @@ body {
 }
 
 #retour_top img {
+    width: 150%;
+}
+
+#retour_bottom {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+}
+
+#retour_bottom.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+#retour_bottom.visible:hover {
+    transform: scale(1.1);
+}
+
+#retour_bottom.at-bottom {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+#retour_bottom img {
     width: 150%;
 }
 
@@ -546,6 +577,17 @@ h2 {
 
     #retour_top {
         position: fixed;
+        bottom: 100px;
+        right: 30px;
+        z-index: 1000;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: ease 0.3s;
+    }
+
+    #retour_bottom {
+        position: fixed;
         bottom: 10px;
         right: 30px;
         z-index: 1000;
@@ -556,6 +598,10 @@ h2 {
     }
 
     #retour_top img {
+        width: 135%;
+    }
+
+    #retour_bottom img {
         width: 135%;
     }
 
@@ -763,6 +809,7 @@ h2 {
 
     body {
         background-image: url(fond_tel.webp);
+        margin-bottom: 30%;
     }
 
     h1 {
@@ -802,8 +849,17 @@ h2 {
     #retour_top {
         display: block;
         position: fixed;
-        width: 40px;
-        right: 20px;
+        width: 44px;
+        right: 15px;
+        bottom: 12%;
+        z-index: 1000;
+    }
+
+    #retour_bottom {
+        display: block;
+        position: fixed;
+        width: 35px;
+        right: 22px;
         bottom: 4.5%;
         z-index: 1000;
     }
