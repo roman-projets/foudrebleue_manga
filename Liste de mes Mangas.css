@@ -28,8 +28,8 @@ body {
 
 #retour_top {
     position: fixed;
-    bottom: 140px;
-    right: 50px;
+    bottom: 12%;
+    right: 2%;
     z-index: 1000;
     opacity: 0;
     visibility: hidden;
@@ -53,8 +53,8 @@ body {
 
 #retour_bottom {
     position: fixed;
-    bottom: 50px;
-    right: 50px;
+    bottom: 2%;
+    right: 2%;
     z-index: 1000;
     opacity: 0;
     visibility: hidden;
@@ -577,8 +577,8 @@ h2 {
 
     #retour_top {
         position: fixed;
-        bottom: 100px;
-        right: 30px;
+        bottom: 12%;
+        right: 3%;
         z-index: 1000;
         opacity: 0;
         visibility: hidden;
@@ -588,8 +588,8 @@ h2 {
 
     #retour_bottom {
         position: fixed;
-        bottom: 10px;
-        right: 30px;
+        bottom: 2%;
+        right: 3%;
         z-index: 1000;
         opacity: 0;
         visibility: hidden;
@@ -849,19 +849,25 @@ h2 {
     #retour_top {
         display: block;
         position: fixed;
-        width: 44px;
-        right: 15px;
-        bottom: 12%;
+        right: 6%;
+        bottom: 10%;
         z-index: 1000;
     }
 
     #retour_bottom {
         display: block;
         position: fixed;
-        width: 35px;
-        right: 22px;
-        bottom: 4.5%;
+        right: 6%;
+        bottom: 1%;
         z-index: 1000;
+    }
+
+    #retour_top img {
+        width: 110%;
+    }
+
+    #retour_bottom img {
+        width: 110%;
     }
 
     .menu-btn {
