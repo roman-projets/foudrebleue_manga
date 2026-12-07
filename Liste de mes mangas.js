@@ -16,7 +16,7 @@ function updateScrollButtons() {
     }
 
     if (backToBottom) {
-        backToBottom.classList.toggle("visible", scrollY > 710 && !enBas);
+        backToBottom.classList.toggle("visible", scrollY > 0 && !enBas);
     }
 }
 
