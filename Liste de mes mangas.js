@@ -16,7 +16,7 @@ function updateScrollButtons() {
     }
 
     if (backToBottom) {
-        backToBottom.classList.toggle("visible", scrollY > 0 && !enBas);
+        backToBottom.classList.toggle("visible", scrollY > 710 && !enBas);
     }
 }
 
@@ -99,12 +99,82 @@ function filterMangas(etat, bouton) {
     appliquerFiltres();
 }
 
+
+function actualiserSeparateurs() {
+    const elements = document.querySelectorAll(".info_manga, .separator");
+
+    let mangaVisiblePrecedent = false;
+    let separateurEnAttente = null;
+
+    // Masquer tous les séparateurs avant de recalculer leur affichage
+    document.querySelectorAll(".separator").forEach(separateur => {
+        separateur.style.display = "none";
+    });
+
+    elements.forEach(element => {
+        if (element.classList.contains("separator")) {
+            if (mangaVisiblePrecedent && !separateurEnAttente) {
+                separateurEnAttente = element;
+            }
+        } else if (element.classList.contains("info_manga")) {
+            if (element.style.display !== "none") {
+
+                // Afficher un seul séparateur entre deux mangas visibles
+                if (mangaVisiblePrecedent && separateurEnAttente) {
+                    separateurEnAttente.style.display = "";
+                }
+
+                mangaVisiblePrecedent = true;
+                separateurEnAttente = null;
+            }
+        }
+    });
+}
+
 function appliquerFiltres() {
     const vendre = document.getElementById("FilterVendre")?.value || "";
     const lettre = document.getElementById("FilterLetter")?.value || "";
     const type = document.getElementById("typeFilter")?.value || "";
     const edition = document.getElementById("editionFilter")?.value || "";
     const recherche = normaliserTexte(document.getElementById("searchFilter")?.value || "");
+
+
+    // Gestion temporaire des mangas dépliables pendant le filtrage
+    const filtrageActif =
+        etatCourant !== "all" ||
+        absentsActif ||
+        favorisActif ||
+        vendre !== "" ||
+        lettre !== "" ||
+        type !== "" ||
+        edition !== "" ||
+        recherche !== "";
+
+    document.querySelectorAll(".masquer").forEach(bloc => {
+        if (filtrageActif) {
+
+            // Mémoriser l'état initial une seule fois
+            if (!bloc.hasAttribute("data-etat-avant-filtre")) {
+                bloc.dataset.etatAvantFiltre =
+                    bloc.classList.contains("ouvert") ? "ouvert" : "ferme";
+            }
+
+            // Déplier temporairement le bloc
+            bloc.classList.add("ouvert");
+
+        } else if (bloc.hasAttribute("data-etat-avant-filtre")) {
+
+            // Restaurer l'état initial après suppression des filtres
+            if (bloc.dataset.etatAvantFiltre === "ferme") {
+                bloc.classList.remove("ouvert");
+            } else {
+                bloc.classList.add("ouvert");
+            }
+
+            bloc.removeAttribute("data-etat-avant-filtre");
+        }
+    });
+
 
     document.querySelectorAll(".info_manga").forEach(manga => {
         const matchFavoris = !favorisActif || manga.dataset.favoris === "oui";
@@ -161,7 +231,7 @@ function appliquerFiltres() {
     if (aucunResultat) {
         aucunResultat.style.display = totalMangasVisibles ? "none" : "block";
     }
-
+    actualiserSeparateurs();
     compteurMangas();
 }
 
