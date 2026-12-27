@@ -291,3 +291,39 @@ function normaliserTexte(texte = "") {
 document.addEventListener("DOMContentLoaded", () => {
     appliquerFiltres();
 });
+
+// Réinitialisation des filtres au chargement de la page
+window.addEventListener("pageshow", () => {
+
+    const filtres = [
+        "FilterLetter",
+        "typeFilter",
+        "editionFilter",
+        "FilterVendre"
+    ];
+
+    filtres.forEach(id => {
+        const filtre = document.getElementById(id);
+
+        if (filtre) {
+            filtre.selectedIndex = 0;
+        }
+    });
+
+    // Réinitialisation des états des filtres
+    etatCourant = "all";
+    favorisActif = false;
+    absentsActif = false;
+
+    document.getElementById("favoris")?.classList.remove("actif");
+    document.getElementById("absents")?.classList.remove("actif");
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.classList.remove("active");
+    });
+
+    document.querySelector('.filter-btn[onclick*="all"]')
+        ?.classList.add("active");
+
+    appliquerFiltres();
+});

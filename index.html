@@ -87,7 +87,7 @@
         <button id="favoris">❤️ Favoris</button>
         <button id="absents">📦 Absents</button>
     </div>
-    <div id="filter" onchange="appliquerFiltres()">
+    <div id="filter" autocomplete="off" onchange="appliquerFiltres()">
         <select id="FilterLetter" onchange="appliquerFiltres()">
             <option value="">A à Z</option>
             <option value="A">A</option>
@@ -118,7 +118,7 @@
             <!-- <option value="Z">Z</option> -->
             <option value="extraits_promotionnels">Extraits Promotionnels</option>
         </select>
-        <select id="typeFilter" onchange="appliquerFiltres()">
+        <select id="typeFilter" autocomplete="off" onchange="appliquerFiltres()">
             <option value="">Tous les types</option>
             <option value="shonen">Shônen</option>
             <option value="shojo">Shôjo</option>
@@ -129,7 +129,7 @@
             <option value="light_novel">Light Novel</option>
             <option value="global_manga">Global Manga</option>
         </select>
-        <select id="editionFilter" onchange="appliquerFiltres()">
+        <select id="editionFilter" autocomplete="off" onchange="appliquerFiltres()">
             <option value="">Tous les éditeurs</option>
             <option value="akata">Akata</option>
             <option value="ankama_editions">Ankama Éditions</option>
@@ -151,7 +151,7 @@
             <option value="taifu-comics">Taifu Comics</option>
             <option value="vega-depuis">Vega Depuis</option>
         </select>
-        <select id="FilterVendre">
+        <select id="FilterVendre" autocomplete="off" onchange="appliquerFiltres()">
             <option value="">Tous</option>
             <option value="avendre">Projet de Vente/À Vendre/Vendu</option>
         </select>
